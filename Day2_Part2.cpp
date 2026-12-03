@@ -45,10 +45,4 @@ int main()
     long long sum = (countr + 1) * 6 + (counto - 1) * 6 + (county - 1) * 6 + (countg - 1) * 6 + (countb - 1) * 6 + (countv - 1) * 6 + 25;
 
     cout << sum << endl;
-    cout << countb << endl;
-    cout << counto << endl;
-    cout << countr << endl;
-    cout << countv << endl;
-    cout << county << endl;
-    cout << countg << endl;
 }
